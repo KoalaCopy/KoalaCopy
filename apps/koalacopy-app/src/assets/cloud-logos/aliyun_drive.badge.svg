@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="aliyun-base" x1="4" y1="2" x2="33" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#667DF8"/><stop offset=".55" stop-color="#7379F7"/><stop offset="1" stop-color="#5D61ED"/>
+    </linearGradient>
+    <radialGradient id="aliyun-glow" cx="0" cy="0" r="1" gradientTransform="translate(23 34) rotate(-99) scale(24 22)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ACBFB" stop-opacity=".9"/><stop offset="1" stop-color="#7ACBFB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="36" height="36" rx="8" fill="url(#aliyun-base)"/>
+  <rect width="36" height="36" rx="8" fill="url(#aliyun-glow)"/>
+  <path d="M28.2 18.7c.2-1.2.3-2.2.1-3.6A11.6 11.6 0 0 0 17 5.3C10.5 5.3 5.3 10.6 5.3 17.1c0 7.5 5.9 13.7 13.3 13.7 5.9 0 11.1-3.8 13-9.5.2-.5-.1-.9-.6-1.1l-2.2-.6c-.6-.1-.7-.4-.6-.9Zm-1.7 1.2c.5.2.6.4.4.9-1.2 3.4-4.5 5.3-8.3 5.3-4.9 0-8.5-4-8.5-9a7.2 7.2 0 0 1 14.4 0c0 .4 0 .8-.1 1.2 0 .4.2.6.6.7l1.5.4Z" fill="#FFF" fill-rule="evenodd"/>
+</svg>

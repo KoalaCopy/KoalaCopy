@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <clipPath id="drive-outline">
+      <path d="M11.829 6.938c2.743-4.75 9.599-4.75 12.342 0l8.443 14.625c2.743 4.75-.686 10.687-6.17 10.687H9.556c-5.485 0-8.913-5.937-6.171-10.687Z"/>
+    </clipPath>
+    <linearGradient id="drive-yellow" x1="36.3" y1="31.05" x2="19.329" y2="20.852" gradientUnits="userSpaceOnUse">
+      <stop offset=".09" stop-color="#FFE921"/><stop offset="1" stop-color="#FEC700"/>
+    </linearGradient>
+    <linearGradient id="drive-blue" x1="21.45" y1="34.052" x2="2.912" y2="22.838" gradientUnits="userSpaceOnUse">
+      <stop offset=".15" stop-color="#A9A8FF"/><stop offset=".33" stop-color="#6D97FF"/><stop offset=".48" stop-color="#3186FF"/>
+    </linearGradient>
+    <linearGradient id="drive-green" x1="24.165" y1="7.103" x2="5.381" y2="15.87" gradientUnits="userSpaceOnUse">
+      <stop offset=".55" stop-color="#0EBC5F"/><stop offset=".85" stop-color="#78C9FF"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#drive-outline)">
+    <path d="M38.795 32.254H21.566L18 26.079l8.615-14.921Z" fill="url(#drive-yellow)"/>
+    <path d="M-2.797 32.252 9.382 11.155l-3.564 6.174h7.129l8.616 14.921Z" fill="url(#drive-blue)"/>
+    <path d="m18.001-3.766 8.615 14.922-3.565 6.174H5.821Z" fill="url(#drive-green)"/>
+  </g>
+</svg>

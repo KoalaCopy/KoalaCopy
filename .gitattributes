@@ -1,0 +1,5 @@
+# Keep source text consistent across platforms.
+* text=auto eol=lf
+
+# Official interoperability fixtures are verified by exact byte hashes.
+crates/koalacopy-mhl/tests/fixtures/** -text

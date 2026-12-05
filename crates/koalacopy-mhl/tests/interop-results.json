@@ -1,0 +1,12 @@
+{
+  "reference_commit": "0fb61f1e4c7c1c3ff422449aa6f091ce0d3b7687",
+  "reference_version": "1.2",
+  "xsd_documents_validated": 12,
+  "xsd_invalid_mutations_rejected": 4,
+  "koalacopy_to_reference": "passed",
+  "reference_to_koalacopy": "passed",
+  "reference_append_roundtrip": "passed",
+  "reference_changed_media_negative_control": "rejected",
+  "offshoot_pro_real_export": "not_accepted_no_licensed_export_fixture",
+  "silverstack_real_export": "not_accepted_no_provenance_verified_export_fixture"
+}

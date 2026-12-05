@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="onedrive-back" x1="7" y1="14" x2="16" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0634AE"/><stop offset=".5" stop-color="#0755EF"/><stop offset="1" stop-color="#0B71FF"/>
+    </linearGradient>
+    <linearGradient id="onedrive-fold" x1="18" y1="8" x2="12" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD8FA"/><stop offset=".46" stop-color="#0B9EEB"/><stop offset="1" stop-color="#0755DF"/>
+    </linearGradient>
+    <linearGradient id="onedrive-front" x1="27" y1="15" x2="22" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1CDEEF"/><stop offset=".57" stop-color="#02A6E9"/><stop offset="1" stop-color="#0873EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="8" fill="#FFF"/>
+  <path d="M11.9 12.1a7.7 7.7 0 0 0-.7 15.4H23V16.2l-8.2-3.8c-1-.3-1.9-.4-2.9-.3Z" fill="url(#onedrive-back)"/>
+  <path d="M5 20.9c3.3-1.1 3.3-6.6 6.5-10A9.2 9.2 0 0 1 27 15.1c-5.9-1.3-8.9 4.2-12.1 9.5-1.4 2.3-2.9 3.2-5 2.6A7.9 7.9 0 0 1 5 20.9Z" fill="url(#onedrive-fold)"/>
+  <path d="M25.8 14.5c4.2 0 7.2 2.7 7.2 6.5s-2.8 6.5-6.8 6.5H11.4c4.7-.8 6.2-13 14.4-13Z" fill="url(#onedrive-front)"/>
+</svg>

@@ -1,0 +1,22 @@
+.disk-action-dialog { width: min(520px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 22px; border: 1px solid #48494d; border-radius: 10px; background: #202125; color: #ededef; box-shadow: 0 20px 80px #0009; overflow: auto; }
+.disk-action-dialog::backdrop { background: #0009; }
+.disk-action-dialog header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.disk-action-dialog h2 { margin: 0; font-size: 16px; font-weight: 500; }
+.disk-action-path { color: #9b9da4; font-size: 12px; overflow-wrap: anywhere; margin: 8px 0 20px; }
+.disk-action-dialog label { display: block; margin-bottom: 8px; }
+.disk-action-dialog input { width: 100%; padding: 8px 10px; background: #141518; border: 1px solid #64666e; border-radius: 4px; color: white; }
+.disk-action-dialog input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.disk-action-help { color: #a4a6af; font-size: 12px; line-height: 1.7; }
+.disk-action-dialog footer { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+.disk-action-error { color: #f0a09a; overflow-wrap: anywhere; }
+.disk-action-success { color: #91c59d; font-size: 16px; }
+.disk-action-progress { display: flex; align-items: center; gap: 10px; padding: 18px 0; }
+.disk-verify-results details { margin: 12px 0; padding: 10px; background: #17181c; border-radius: 4px; overflow-wrap: anywhere; }
+.disk-verify-results summary { cursor: pointer; }
+.disk-hidden-bar { display: flex; justify-content: center; padding: 8px; }
+.disk-hidden-bar button { border: 0; background: transparent; color: #a4a6af; font-size: 12px; text-decoration: underline; }
+.disk-cascade-note { color: var(--accent-text); font-size: 11px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.disk-source-details { font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; }
+.disk-source-details p { margin-top: 6px; }
+.disk-source-details details { margin: 12px 0; padding: 10px; background: #17181c; border-radius: 4px; }
+.disk-source-details summary { cursor: pointer; }

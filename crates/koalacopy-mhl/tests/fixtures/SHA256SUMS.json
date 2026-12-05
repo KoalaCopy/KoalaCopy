@@ -1,0 +1,12 @@
+{
+  "official-flat/ascmhl/0001_A002R2EC_2020-01-16_091500Z.mhl": "b989bfbcc7966621bdd28ddd93d36d0fec02ce35e4d74b75efd97f4a2e670715",
+  "official-flat/ascmhl/ascmhl_chain.xml": "e1061e1af3b34600abfa9ab9b1ad1b959eb367be5839c88f1c4fc7c666562bda",
+  "official-flat/Clips/A002C006_141024_R2EC.mov": "fc4b5fd6816f75a7c81fc8eaa9499d6a299bd803397166e8c4cf9280b801d62c",
+  "official-flat/Clips/A002C007_141024_R2EC.mov": "da1464fd7ceaf38ff56043bc1774af4fb5cb83ef5358981d78de0b8be5a6fbcb",
+  "official-flat/Sidecar.txt": "f07b729a7e9e8fbc2959f4dff8a242defe7bd622f07223696f43d008e7ce95b9",
+  "PROVENANCE.md": "e43ed4206d55fabc10cd326e64ebcfffdfe86ab52db567db163e71b663d9d939",
+  "reference-requirements.lock": "279870f8761fee92d1f780f72a641392f5f5588152388abbe820a58886bef2ec",
+  "xsd/ASC-LICENSE.md": "ddd816aeb0833ccdfe759996396f56dd2ba8e5f5c1b13fae752eb9a2bd681d12",
+  "xsd/ASCMHL.xsd": "ddb8ddb6ba3d0c954dd9fcc150d432fa43257f21d7de69c30594d09c6dbf258f",
+  "xsd/ASCMHLDirectory.xsd": "775b198d6b3234a81cb0460c3914d474f57c29b7f719f84cd9f4fac5a0a9b8b8"
+}

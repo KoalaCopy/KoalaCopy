@@ -1,0 +1,14 @@
+{
+  "name": "koalacopy-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm --filter koalacopy-app tauri dev",
+    "build": "pnpm --filter koalacopy-app tauri build",
+    "dev:web": "pnpm --filter koalacopy-app dev",
+    "android:dev": "pnpm --filter koalacopy-app tauri android dev",
+    "ios:dev": "pnpm --filter koalacopy-app tauri ios dev",
+    "test:rust": "cargo test --workspace --exclude koalacopy-app-tauri --exclude tauri-plugin-koalacopy-host"
+  }
+}

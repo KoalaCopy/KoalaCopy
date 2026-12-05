@@ -1,0 +1,138 @@
+.native-titlebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 8px;
+  height: 32px;
+  padding: 0 6px;
+  flex-shrink: 0;
+  background: transparent;
+  user-select: none;
+}
+.native-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 100%;
+  gap: 6px;
+  margin-right: 8px;
+  color: #d6d7dc;
+  font-size: 12px;
+  font-weight: 600;
+}
+.native-brand-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.native-brand > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.native-toolbar {
+  display: flex;
+  align-items: center;
+  background: #202226;
+  border: 1px solid #3e4147;
+  border-radius: 4px;
+  padding: 1px;
+  gap: 1px;
+}
+.native-toolbar > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 25px;
+  min-width: 76px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: #b2b5bc;
+  font-size: 11px;
+}
+.native-toolbar > button:hover,
+.native-toolbar > button.selected {
+  background: var(--control-hover-bg);
+  color: var(--text);
+  box-shadow: none;
+}
+.native-titlebar-tools,
+.native-titlebar-actions {
+  display: flex;
+  align-items: center;
+  grid-row: 1;
+  height: 100%;
+  gap: 3px;
+}
+.native-titlebar-tools {
+  grid-column: 1;
+  justify-self: start;
+  min-width: 0;
+  max-width: 100%;
+}
+.native-titlebar-actions {
+  grid-column: 2;
+  justify-self: end;
+}
+.titlebar-icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #a5a9b1;
+}
+.titlebar-icon:hover,
+.titlebar-icon.selected {
+  background: #41454b;
+  color: #f0eef6;
+}
+.titlebar-icon:active {
+  background: #4b4f57;
+  color: #fff;
+}
+.native-window-controls {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+@media (max-width: 599px) {
+  .native-titlebar {
+    height: calc(48px + env(safe-area-inset-top));
+    padding-top: env(safe-area-inset-top);
+    column-gap: 6px;
+  }
+  .native-brand {
+    margin-right: 4px;
+  }
+  .native-toolbar {
+    justify-self: center;
+  }
+  .native-toolbar > button {
+    height: 30px;
+    min-width: 66px;
+    padding: 0 10px;
+  }
+  .native-titlebar-tools,
+  .native-titlebar-actions {
+    gap: 0;
+  }
+  .titlebar-icon {
+    width: 32px;
+    height: 34px;
+  }
+  .native-window-controls {
+    display: none;
+  }
+}

@@ -1,0 +1,64 @@
+# Rust / Cargo (commit Cargo.lock for reproducible application builds)
+/target/
+**/*.rs.bk
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+.pnpm-store/
+*.local
+*.tsbuildinfo
+
+# Generated Tauri schemas and mobile build artifacts
+/apps/koalacopy-app/src-tauri/gen/schemas/
+/apps/koalacopy-app/src-tauri/gen/android/app/build/
+/apps/koalacopy-app/src-tauri/gen/ios/build/
+
+# Local design experiments and image-generation metadata
+/apps/koalacopy-app/previews/
+
+# Environment files, credentials, and signing keys
+.env
+.env.*
+!.env.example
+!.env.sample
+/.cargo/credentials
+/.cargo/credentials.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs, caches, and test coverage
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+coverage/
+
+# KoalaCopy runtime temp & test artifacts
+*.koalacopy.*.part
+*.db
+*.db-shm
+*.db-wal
+
+# Retired raster icon candidates (the app uses the committed SVG icons)
+/apps/koalacopy-app/src/assets/disk-icons/01.png
+/apps/koalacopy-app/src/assets/disk-icons/02.png
+/apps/koalacopy-app/src/assets/disk-icons/03.png
+/apps/koalacopy-app/src/assets/disk-icons/04.png
+/apps/koalacopy-app/src/assets/disk-icons/06.png
+/apps/koalacopy-app/src/assets/disk-icons/folder.png
+/apps/koalacopy-app/src/assets/disk-icons/folder.prompt.txt

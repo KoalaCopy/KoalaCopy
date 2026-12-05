@@ -1,0 +1,19 @@
+[package]
+name = "koalacopy-mhl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+quick-xml.workspace = true
+koalacopy-hash.workspace = true
+koalacopy-vfs.workspace = true
+sha2.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
